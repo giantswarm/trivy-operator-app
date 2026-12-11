@@ -7,7 +7,7 @@ directories:
     git:
       url: https://github.com/giantswarm/trivy-operator-upstream
       # renovate: datasource=github-tags depName=giantswarm/trivy-operator-upstream
-      ref: v0.36.1
+      ref: v0.37.0
     includePaths:
       - deploy/helm/**/*
     excludePaths:
