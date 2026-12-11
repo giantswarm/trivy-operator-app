@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'chore: fix vulnerabilities inside deps (#3123)'
-      sha: b40091af2bfba4c90b109fc0817d6c3f49bfc9a4
+      commitTitle: 'release: prepare v0.37.0 (#3163)...'
+      sha: afd392c9a699385c68e0956db439d96f09a4f8f2
       tags:
-      - v0.36.1
+      - v0.37.0
     path: .
   path: helm/trivy-operator/charts/trivy-operator
 - contents:
