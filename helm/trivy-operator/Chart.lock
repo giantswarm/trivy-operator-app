@@ -1,6 +1,6 @@
 dependencies:
 - name: trivy-operator
   repository: ""
-  version: 0.38.1
-digest: sha256:2a9f99dba67fc110caf59ca2d191a106e540d25a70314a3b02a4fad4f4d2b50d
-generated: "2026-11-19T20:52:58.970615417Z"
+  version: 0.39.0
+digest: sha256:b3e147434f41936e261a3dc8354e0430e23f115c422d4a9c06a688115d763082
+generated: "2026-12-11T20:01:13.926594244Z"
